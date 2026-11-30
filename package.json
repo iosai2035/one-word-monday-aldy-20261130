@@ -1,0 +1,1 @@
+{"description":"One Word Monday — scores a pool of candidate words against the house judge's five criteria and writes the winner to entry.txt.","engines":{"node":">=22"},"license":"MIT","name":"one-word-monday-aldy","private":true,"scripts":{"start":"node main.ts","verify":"MAKEFUN_OUTPUT_DIR=/tmp/one-word-monday-verify node main.ts"},"type":"module","version":"1.0.0"}
